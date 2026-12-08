@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+---
+<Base title="Privacy" description="Privacy policy for davestia.com and the rclone-backup tool.">
+  <PageHead title="Privacy" lead="What this site and its small tools do with your data." />
+  <div class="page-body">
+    <div class="wrap">
+      <h2>This website</h2>
+      <p>davestia.com is a static site. It has no accounts, no comment forms, no cookies and no analytics. The hosting provider (GitHub Pages) may keep standard server logs, such as IP addresses, under its own privacy policy.</p>
+
+      <h2>rclone-backup</h2>
+      <p>rclone-backup is a private Google OAuth client used only by David Setiadhi to back up his own computer to his own Google Drive with <a href="https://rclone.org">rclone</a>. It is not offered to other users.</p>
+      <ul>
+        <li>It requests the <code>drive.file</code> scope, so it can see only the files it uploaded itself.</li>
+        <li>Files go directly from the owner's computer to the owner's Google Drive. No copy is sent to, or stored on, any other server.</li>
+        <li>The access token stays in a local configuration file on the owner's computer and is not shared.</li>
+        <li>Access can be removed at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      </ul>
+      <p>The use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+      <h2>Contact</h2>
+      <p>Questions: <span class="email-protect" data-label="Email">Email</span>.</p>
+      <p class="meta">Last updated: 8 December 2026.</p>
+    </div>
+  </div>
+</Base>
