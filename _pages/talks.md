@@ -2,7 +2,7 @@
 layout: page
 title: talks
 permalink: /talks/
-description: Invited talks, lectures, and official visits, with press coverage.
+description: Invited talks, guest lectures, and official visits by David Setiadhi, with links to the press coverage.
 nav: true
 nav_order: 6
 og_image: /assets/img/og/talk-iprc-plasma.png

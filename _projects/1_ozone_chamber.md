@@ -30,7 +30,13 @@ The aim is a cycle you can set from a model and trust everywhere in the load, wi
 
 #### Status
 
-Defense in mid-December 2026. Two journal papers from the dissertation are in preparation, so the CFD and validation results will appear here once they are published.
+Defense on 24 December 2026. Two journal papers from the dissertation are in preparation, so the CFD and validation results will appear here once they are published.
+
+#### People
+
+- Prof. Dr. Kadir Çavdar (Bursa Uludağ University): PhD supervisor.
+- Wan Hafizh Zulfikar: works on the ozone sterilizer project as a team member.
+- David Setiadhi: PhD research. Built the model, the CFD and the prototype chamber.
 
 #### Try the numbers
 

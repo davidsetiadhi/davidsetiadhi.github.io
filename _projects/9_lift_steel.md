@@ -21,7 +21,7 @@ The question came from a factory: which steel is cheaper for the same job? I sim
 
 #### Status
 
-The simulations and the cost analysis are done, and a first paper is being written.
+The simulations and the cost analysis are done, and a first paper is being written. The calculator for choosing the steel grade and wall thickness is free to use: [RHS arm steel grade and wall thickness calculator](https://doi.org/10.5281/zenodo.24660413) (spreadsheet and Python, on Zenodo).
 
 #### People
 

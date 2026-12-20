@@ -28,7 +28,7 @@ export const SITE = {
   author: 'David Setiadhi',
   tagline: 'David Setiadhi, mechanical engineer',
   description:
-    'David Setiadhi is a mechanical engineer who uses computer models and lab tests to answer practical questions in health, energy, safety, industry and the environment. PhD candidate at Bursa Uludağ University and R&D Engineer at Mertay Makina.',
+    'David Setiadhi, mechanical engineer: computer models and lab tests for health, energy, safety and industry. PhD candidate, Bursa Uludağ University.',
   orcid: '0000-0002-1765-1294',
 };
 

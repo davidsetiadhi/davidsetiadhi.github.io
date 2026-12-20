@@ -129,6 +129,12 @@ def write_news(key: str, bibtex: str, doi: str, today: dt.date) -> None:
     title = field(bibtex, "title").replace("{", "").replace("}", "")
     venue = field(bibtex, "journal") or field(bibtex, "booktitle") or field(bibtex, "publisher")
     venue_md = f" in *{venue}*" if venue else ""
+    kind = field(bibtex, "type").lower()
+    if bibtex.lstrip().lower().startswith("@misc") or "zenodo" in doi.lower():
+        label = "New software" if "software" in kind or "calculator" in title.lower() else "New dataset"
+        lead = f"{label} on Zenodo"
+    else:
+        lead = f"New paper published{venue_md}"
     path = NEWS / f"paper_{key}.md"
     if path.exists():
         return
@@ -136,7 +142,7 @@ def write_news(key: str, bibtex: str, doi: str, today: dt.date) -> None:
         "---\n"
         f"layout: post\ndate: {today.isoformat()}\ninline: true\nrelated_posts: false\n"
         "---\n\n"
-        f"New paper published{venue_md}: [{title}](https://doi.org/{doi})\n",
+        f"{lead}: [{title}](https://doi.org/{doi})\n",
         encoding="utf-8",
     )
 

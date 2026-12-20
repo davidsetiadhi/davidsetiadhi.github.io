@@ -6,7 +6,7 @@ description: Ringkasan profil, riset, dan peluang kerja sama dalam Bahasa Indone
 og_image: /assets/img/og/talks-in-indonesia.png
 ---
 
-Saya David Setiadhi, insinyur mesin dan kandidat doktor Teknik Mesin di Bursa Uludağ University, Turki. Sidang disertasi saya dijadwalkan pertengahan Desember 2026. Mulai Januari 2027 saya terbuka untuk posisi **postdoc**, **dosen**, atau **R&D engineer**, di Turki, Indonesia, maupun negara lain.
+Saya David Setiadhi, insinyur mesin dan kandidat doktor Teknik Mesin di Bursa Uludağ University, Turki. Sidang disertasi saya dijadwalkan 24 Desember 2026. Mulai Januari 2027 saya terbuka untuk posisi **postdoc**, **dosen**, atau **R&D engineer**, di Turki, Indonesia, maupun negara lain.
 
 #### Riset
 

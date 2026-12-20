@@ -36,6 +36,7 @@ const news = defineCollection({
   loader: glob({ pattern: '*.md', base: './_news' }),
   schema: z.object({
     title: z.string().optional(),
+    description: z.string().optional(),
     date: looseDate,
     inline: z.boolean().default(true),
   }),

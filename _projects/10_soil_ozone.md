@@ -27,7 +27,7 @@ Ongoing since 2026. Results will appear after the first paper is published.
 
 #### People
 
-- Wan Hafizh Zulfikar and Fatih Rahman Hermawan, with other team members whose names will be added.
+- Wan Hafizh Zulfikar and Fatih Rahman Hermawan: team members.
 - David Setiadhi: leads the project, set the research questions and designed the review and the database.
 
 **Tools and skills:** systematic review (PRISMA), research database design, data extraction and quality control, unit conversion, graph digitizing, Python (pandas).

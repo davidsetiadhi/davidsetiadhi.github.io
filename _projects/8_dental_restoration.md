@@ -29,6 +29,6 @@ Ongoing since 2026. Results will appear after the first paper is published.
 - Fadhil Arrahman: works on the project as a team member.
 - David Setiadhi: leads the project, designed the study and builds the model.
 
-The work is done with Bursa Uludağ University's Faculty of Dentistry; the names of the advisors will be added here.
+The work is done with Bursa Uludağ University's Faculty of Dentistry.
 
 **Tools and skills:** ANSYS Workbench (finite element analysis), SolidWorks, Python (pandas, PyMuPDF), systematic literature review, reading numbers from published graphs with accuracy checks, data quality control.

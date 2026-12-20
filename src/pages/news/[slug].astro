@@ -10,8 +10,13 @@ export async function getStaticPaths() {
 const { n } = Astro.props;
 const { Content } = await render(n);
 const when = fmtDate(n.data.date, { day: 'numeric', month: 'long', year: 'numeric' });
+// Plain text of the item, for a unique page title and a search-result description.
+const plain = (n.body ?? '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[*_`#>]/g, '').replace(/\s+/g, ' ').trim();
+const cut = (s: string, max: number) => (s.length <= max ? s : s.slice(0, s.lastIndexOf(' ', max - 1)).replace(/[,:;.]$/, '') + '…');
+const title = n.data.title ?? `${cut(plain, 60)} (${when})`;
+const description = n.data.description ?? cut(plain, 155);
 ---
-<Base title={n.data.title ?? `News, ${when}`}>
+<Base title={title} description={description}>
   <PageHead title={n.data.title ?? when} crumb={{ href: '/news/', label: 'News' }} />
   <div class="page-body"><div class="wrap"><article class="prose"><Content /></article></div></div>
 </Base>

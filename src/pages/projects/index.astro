@@ -6,7 +6,7 @@ import PageHead from '../../components/PageHead.astro';
 const all = (await getCollection('projects')).sort((a, b) => a.data.importance - b.data.importance);
 const groups = ['research', 'industry'].map((c) => ({ c, items: all.filter((p) => p.data.category === c) }));
 ---
-<Base title="Research" description="Research and industry projects, with the papers behind them.">
+<Base title="Research" description="Research and industry projects by David Setiadhi in health, energy, safety and industry, with the papers behind them.">
   <PageHead title="Research" lead="Research and industry projects, with the papers behind them." />
   <div class="page-body">
     <div class="wrap">

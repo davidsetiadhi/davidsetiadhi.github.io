@@ -2,7 +2,7 @@
 layout: page
 title: Tipping threshold of a platform
 permalink: /tools/tipping/
-description: Static tipping slope and sideways push for a platform with a payload.
+description: Free calculator for the static tipping slope and the sideways push that tips a work platform carrying a payload.
 og_image: /assets/img/og/stair-platform.png
 ---
 

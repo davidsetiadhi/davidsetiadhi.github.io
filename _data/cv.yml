@@ -8,7 +8,7 @@
 
 # Opening paragraph of the PDF (the website shows the About page instead).
 profile: >-
-  I am a mechanical engineer and PhD candidate at Bursa Uludağ University (defense expected December 2026). My doctoral work models gas-phase ozone transport in a closed recirculating sterilization chamber for reusable medical devices, using a mathematical model, ANSYS Fluent simulation, and an experimental setup I built and instrumented. Since March 2023 I have also worked in industrial R&D, designing and validating precision fixtures and mechanisms for automotive clients such as Bosch, Tesla, Odelo, and OPmobility. Before that I spent seven years in research assistance, laboratory management, and teaching support at Universitas Muhammadiyah Surakarta.
+  I am a mechanical engineer and PhD candidate at Bursa Uludağ University (defense on 24 December 2026). My doctoral work models gas-phase ozone transport in a closed recirculating sterilization chamber for reusable medical devices, using a mathematical model, ANSYS Fluent simulation, and an experimental setup I built and instrumented. Since March 2023 I have also worked in industrial R&D, designing and validating precision fixtures and mechanisms for automotive clients such as Bosch, Tesla, Odelo, and OPmobility. Before that I spent seven years in research assistance, laboratory management, and teaching support at Universitas Muhammadiyah Surakarta.
 
 cv:
   name: David Setiadhi
@@ -33,7 +33,7 @@ cv:
         end_date: 2026-12
         highlights:
           - "Dissertation: Mathematical Modeling, CFD Simulation, and Experimental Validation of Gas-Phase Ozone Transport in a Closed Recirculating Sterilization Chamber"
-          - "Supervisor: Prof. Dr. Kadir Çavdar. Defense expected December 2026."
+          - "Supervisor: Prof. Dr. Kadir Çavdar. Defense on 24 December 2026."
       - institution: Universitas Muhammadiyah Surakarta
         area: Mechanical Engineering
         degree: M.Eng.

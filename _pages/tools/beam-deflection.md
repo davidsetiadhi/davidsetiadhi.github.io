@@ -2,7 +2,7 @@
 layout: page
 title: Beam deflection and bending stress
 permalink: /tools/beam-deflection/
-description: Four classic support cases with rectangle, round, and tube sections.
+description: Free calculator for beam deflection and bending stress, with four classic support cases and rectangle, round, and tube sections.
 og_image: /assets/img/og/scissor-lift.png
 ---
 
