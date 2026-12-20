@@ -23,7 +23,7 @@ directions:
     label: Engines & energy
     hue: '#a35a12'
     why: Burning less fuel in small engines, and keeping energy hardware safe and cool.
-    next: Publish the engine study, and start a computer study on solar panels in 2027.
+    next: Publish the engine study and the solar panel cooling study.
   - id: industry
     label: Industry
     hue: '#1749bc'
@@ -99,10 +99,10 @@ projects:
   - id: solar
     label: Solar panel CFD
     direction: energy
-    status: planned
-    period: Planned for 2027
-    summary: A planned computer study (CFD) on photovoltaic solar panels.
-    role: Will lead the study.
+    status: ongoing
+    period: 2026 to now
+    summary: A computer study (CFD) on cooling photovoltaic solar panels, so they lose less power when they get hot.
+    role: Leads the study.
     people: [Dessy Ade Pratiwi]
     skills: [CFD]
 
