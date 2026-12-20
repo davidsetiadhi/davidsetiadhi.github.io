@@ -94,6 +94,8 @@ cv:
       - bullet: "Ozone sterilization chamber (PhD): a mathematical model and ANSYS Fluent CFD of ozone generation and transport in a closed recirculating chamber, checked against experiments on a prototype I built."
       - bullet: "Bosch TS5 double scissor-lift (Mertay Makina): concept, structural and hydraulic design, fabrication, and delivery of two units integrated with a conveyor line."
       - bullet: "EV battery pack case thermal study (TÜBİTAK 1501 funded): FEM comparison of sheet metal and SMC cases, validated against analytical conduction and convection solutions, with thermal-shock testing to UN/ECE Regulation No. 100."
+      - bullet: "Steel grade and wall thickness for scissor lift arms: a requirement-based decision map from FEA, a beam model and cost, presented at MEST2026, Surakarta (December 2026); paper in review for the proceedings."
+      - bullet: "Modular 3D-printed Petri dish rack for ozone sterilization tests, with a multi-zone reduced-order model in MATLAB, presented at ISEDIR 2026 (online, December 2026)."
       - bullet: "Ozone sterilization prototype for dental instruments, presented at UBAK International Congress II (2024)."
       - bullet: "Tipping threshold of undocked maintenance stair platforms, a rigid-body dynamics study presented at the ASES International Selcuk Congress (2025)."
       - bullet: "Ballistic and coating mechanics at UMS: FEM of alumina and Weldox 460E armor, and residual stress in PVD TiN coatings."

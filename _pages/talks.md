@@ -2,11 +2,33 @@
 layout: page
 title: talks
 permalink: /talks/
-description: Invited talks, guest lectures, and official visits by David Setiadhi, with links to the press coverage.
+description: Conference talks, invited talks, guest lectures, and official visits by David Setiadhi, with links to the press coverage.
 nav: true
 nav_order: 6
 og_image: /assets/img/og/talk-iprc-plasma.png
 ---
+
+<div class="row mb-4 align-items-center">
+  <div class="col-sm-4 mb-2 mb-sm-0">
+    <img src="/assets/img/illustrations/ozone-chamber.svg" class="img-fluid rounded" alt="Sketch of a closed ozone sterilization chamber" loading="lazy">
+  </div>
+  <div class="col-sm-8">
+    <p class="mb-1"><strong>15 to 17 Dec 2026</strong></p>
+    <p class="mb-1">4th International Symposium on Engineering, Design and Innovative Research (ISEDIR 2026), online</p>
+    <p class="mb-0">Conference talk: <em>A modular 3D-printed Petri dish rack with perforated walls for ozone gas sterilization</em>. With Cüneyt Özakın, Mert Öztürk and Kadir Çavdar.</p>
+  </div>
+</div>
+
+<div class="row mb-4 align-items-center">
+  <div class="col-sm-4 mb-2 mb-sm-0">
+    <img src="/assets/img/illustrations/lift-steel.svg" class="img-fluid rounded" alt="Concept sketch: scissor lift arms and the hollow steel section they are made of" loading="lazy">
+  </div>
+  <div class="col-sm-8">
+    <p class="mb-1"><strong>14 to 15 Dec 2026</strong></p>
+    <p class="mb-1">MEST2026, Surakarta, Indonesia</p>
+    <p class="mb-0">Conference talk: <em>Requirement-based selection of steel grade and wall thickness for scissor lift arms</em>. With Fahmi Faqih Montoya, Fakhri Husamulhaq Ahmad, Behzad Akbari, Mert Öztürk and Kadir Çavdar. See the <a href="/projects/9_lift_steel/">project page</a>.</p>
+  </div>
+</div>
 
 <div class="row mb-4 align-items-center">
   <div class="col-sm-4 mb-2 mb-sm-0">

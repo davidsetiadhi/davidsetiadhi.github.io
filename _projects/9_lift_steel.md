@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Choosing the steel for scissor lift arms
-description: How a machine maker can choose the cheapest steel for lift arms that is still safe and stiff enough. First paper in preparation.
+description: How a machine maker can choose the cheapest steel for lift arms that is still safe and stiff enough. Presented at MEST2026; paper in review.
 importance: 9
 category: industry
 img: assets/img/illustrations/lift-steel.svg
@@ -21,7 +21,7 @@ The question came from a factory: which steel is cheaper for the same job? I sim
 
 #### Status
 
-The simulations and the cost analysis are done, and a first paper is being written. The calculator for choosing the steel grade and wall thickness is free to use: [RHS arm steel grade and wall thickness calculator](https://doi.org/10.5281/zenodo.24660413) (spreadsheet and Python, on Zenodo).
+The simulations and the cost analysis are done. The work was presented at MEST2026 in Surakarta, Indonesia, in December 2026, and the paper is in review for the conference proceedings. The calculator for choosing the steel grade and wall thickness is free to use: [RHS arm steel grade and wall thickness calculator](https://doi.org/10.5281/zenodo.24660413) (spreadsheet and Python, on Zenodo).
 
 #### People
 

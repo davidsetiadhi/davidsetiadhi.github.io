@@ -47,4 +47,5 @@ Defense on 24 December 2026. Two journal papers from the dissertation are in pre
 #### Related work
 
 - Setiadhi, Çavdar, Özakın, Ayas (2026). Engineering optimization of ozone generation technologies for medical device sterilization: a review. _Journal of Physics D: Applied Physics_ 59(9), 093002. [doi:10.1088/1361-6463/ae38f1](https://doi.org/10.1088/1361-6463/ae38f1)
+- Setiadhi, Özakın, Öztürk, Çavdar (2026). A modular 3D-printed Petri dish rack with perforated walls for ozone gas sterilization. _ISEDIR 2026_ (online).
 - Setiadhi, Akbari, Çavdar (2024). Ozone sterilization prototype for dental instruments. _UBAK International Congress II_.
