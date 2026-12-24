@@ -28,7 +28,7 @@ export const SITE = {
   author: 'David Setiadhi',
   tagline: 'David Setiadhi, mechanical engineer',
   description:
-    'David Setiadhi, mechanical engineer: computer models and lab tests for health, energy, safety and industry. PhD candidate, Bursa Uludağ University.',
+    'David Setiadhi, mechanical engineer: computer models and lab tests for health, energy, safety and industry. PhD, Bursa Uludağ University.',
   orcid: '0000-0002-1765-1294',
 };
 

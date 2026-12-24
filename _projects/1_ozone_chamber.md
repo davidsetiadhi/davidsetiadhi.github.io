@@ -30,7 +30,7 @@ The aim is a cycle you can set from a model and trust everywhere in the load, wi
 
 #### Status
 
-Defense on 24 December 2026. Two journal papers from the dissertation are in preparation, so the CFD and validation results will appear here once they are published.
+I defended the dissertation on 24 December 2026. Two journal papers from the dissertation are in preparation, so the CFD and validation results will appear here once they are published.
 
 #### People
 

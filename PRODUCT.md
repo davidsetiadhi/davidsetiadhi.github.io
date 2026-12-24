@@ -9,7 +9,7 @@
 - Who is this? The answer is David's face, his name, and one plain sentence about what he does.
 - What does he work on, and why does it matter? The interactive research map answers this. Each topic says who benefits and where the work is going.
 - Who does he work with? The team, shown with faces. Davestia Lab is David plus this team.
-- Is he available? Yes: PhD defense in mid-December 2026, open to postdoc, lecturer and R&D roles from January 2027.
+- Is he available? Yes: PhD defended on 24 December 2026, open to postdoc, lecturer and R&D roles from January 2027.
 
 ## Voice
 - Plain English that a non-engineer understands on first reading. Short sentences.

@@ -25,8 +25,9 @@ const person = {
   '@type': 'Person',
   name: SITE.author,
   url: new URL('/', Astro.site).href,
-  jobTitle: 'PhD candidate in Mechanical Engineering',
-  affiliation: [{ '@type': 'CollegeOrUniversity', name: 'Bursa Uludağ University' }, { '@type': 'Organization', name: 'Mertay Makina' }],
+  jobTitle: 'R&D Engineer',
+  worksFor: { '@type': 'Organization', name: 'Mertay Makina' },
+  alumniOf: [{ '@type': 'CollegeOrUniversity', name: 'Bursa Uludağ University' }, { '@type': 'CollegeOrUniversity', name: 'Universitas Muhammadiyah Surakarta' }],
   sameAs: [
     `https://orcid.org/${SITE.orcid}`,
     `https://www.linkedin.com/in/${socials.linkedin_username}`,
